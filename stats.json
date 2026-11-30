@@ -1,37 +1,36 @@
 {
-  "generated": "2026-11-27",
-  "total": 1192,
+  "generated": "2026-11-30",
+  "total": 1206,
   "channels": {
     "github": {
-      "total": 577,
+      "total": 580,
       "releases": 30,
       "latest": "v0.2.3",
       "latest_date": "2026-11-02"
     },
     "appimage": {
-      "total": 95,
+      "total": 101,
       "releases": 6,
       "latest": "v0.2.3"
     },
     "launchpad": {
-      "total": 163,
+      "total": 166,
       "by_series": {
-        "resolute": 73,
-        "noble": 90
-      },
-      "stale": true
+        "resolute": 74,
+        "noble": 92
+      }
     },
     "copr": {
-      "total": 357,
+      "total": 359,
       "by_release": {
         "Fedora 43": 78,
-        "Fedora 44": 159,
+        "Fedora 44": 161,
         "Fedora 45": 73,
         "Fedora rawhide": 47
       },
-      "enablements": 88,
+      "enablements": 89,
       "enablements_by_release": {
-        "Fedora 43": 15,
+        "Fedora 43": 16,
         "Fedora 44": 45,
         "Fedora 45": 12,
         "Fedora rawhide": 16
@@ -44,8 +43,5 @@
       "first_submitted": "2026-07-25",
       "last_modified": "2026-11-02"
     }
-  },
-  "failed": [
-    "launchpad"
-  ]
+  }
 }
